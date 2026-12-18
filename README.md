@@ -9,3 +9,4 @@ triggered by GitHub push events.
 - Event: Push
 - Purpose: Verify automatic repository scanning.
 - Test status: Initiated
+PIPEGUARD GitHub Checks integration test.
